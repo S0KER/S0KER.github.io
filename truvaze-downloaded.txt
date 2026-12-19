@@ -1,0 +1,9 @@
+# Truvaze 已下载视频清单
+# 本文件由油猴脚本读取，用于手机/电脑同步"已下载"标记
+# 一行一个，支持两种写法（可混用）：
+#   1. 视频 ID：  zxy4Kz0Nv7jP0d7j
+#   2. 完整链接： https://truvaze.com/zh-CN/movie/zxy4Kz0Nv7jP0d7j
+# 以 # 或 // 开头的行会被忽略
+# 更新方法：打开下面链接 → 点铅笔(Edit) → 修改 → 点 Commit changes
+# https://github.com/S0KER/S0KER.github.io/edit/master/truvaze-downloaded.txt
+# ---- 在下面添加已下载视频，一行一个 ----
